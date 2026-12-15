@@ -1,1 +1,15 @@
 @charset "UTF-8";
+/* common */
+/* header */
+.container .header{display:block;width:100%;}
+.container .header:after{display:block;width:100%;height:100%;background-image:url(img/main/mainVisual.png);background-position:center center;background-size:cover;content:"";}
+.container .header .wrap{}
+.container .header .wrap .logo{}
+.container .header .wrap .logo .link{}
+.container .header .wrap .logo .link .logo_img{}
+.container .header .wrap .logo .link .logo_txt{}
+.container .header .wrap .nav{}
+/* main */
+.container .main{}
+/* footer */
+.container .footer{}

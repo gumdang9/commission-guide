@@ -35,6 +35,6 @@
 /* NanumPenScript */
 @font-face{
     font-family:'NPS';
-    font-weight:200;
+    font-weight:400;
     src:url("../font/NanumPenScript-Regular.woff") format('woff');
 }
