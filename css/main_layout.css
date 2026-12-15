@@ -1,15 +1,15 @@
 @charset "UTF-8";
 /* common */
 /* header */
-.container .header{display:block;width:100%;}
-.container .header:after{display:block;width:100%;height:100%;background-image:url(img/main/mainVisual.png);background-position:center center;background-size:cover;content:"";}
-.container .header .wrap{}
-.container .header .wrap .logo{}
-.container .header .wrap .logo .link{}
-.container .header .wrap .logo .link .logo_img{}
-.container .header .wrap .logo .link .logo_txt{}
-.container .header .wrap .nav{}
+.container .header{display:block;position:absolute;width:100%;}
+.container .header .logo{}
+.container .header .logo .link{}
+.container .header .logo .link .logo_img{}
+.container .header .logo .link .logo_txt{}
+.container .header .nav{}
 /* main */
-.container .main{}
+.container .main{display:block;width:100%;}
+.container .main .visual{display:block;width:100%;height:400px;background-image:linear-gradient(20deg,#9cf,#c9f);}
+.container .main .visual:before{display:block;width:100%;height:100%;background-image:url(../img/main/mainVisual.png);background-position:center center;background-size:cover;content:"";}
 /* footer */
 .container .footer{}
