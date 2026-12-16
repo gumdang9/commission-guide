@@ -1,0 +1,51 @@
+(function ($) {
+    'use strict';
+    // tab menu - S
+    $('.tab_wrap').each(function(){
+        var $this = $(this),
+            $tabMenu = $this.children('.tab_menu'),
+            $tabOpen = $tabMenu.find('.tab_open'),
+            $tabItem = $tabMenu.find('.tab_list .tab_item'),
+            $tabActive = $tabMenu.find('.tab_list .tab_item.active'),
+            $tabBtn = $tabItem.find('button.btn'),
+            $tabContents = $this.children('.tab_contents'),
+            $contentItem = $tabContents.children('.content_item'),
+            $contentActive = $tabContents.children('.content_item.active');
+        $tabOpen.find('span em').text($tabActive.find('span em').text());
+        $tabBtn.removeAttr('title');
+        $tabActive.find('.btn').attr('title','선택됨');
+        if($tabMenu.is('.effect_fade') === true){$contentActive.addClass('on');}
+        $tabOpen.off().on('click',function(){
+            var $thisOpen = $(this);
+            if($thisOpen.is('.active') === true){
+                $thisOpen.removeClass('active').attr('title','탭메뉴 열기').next().stop().slideUp();
+            }else if($thisOpen.is('.active') === false){
+                $thisOpen.addClass('active').attr('title','탭메뉴 닫기').next().stop().slideDown();
+            }
+        });
+        $tabBtn.on('click',function(){
+            var $thisBtn = $(this),
+                $thisIndex = $thisBtn.parent().index(),
+                $thisText = $thisBtn.find('span > em').text(),
+                $indexContent = $contentItem.eq($thisIndex);
+            $thisBtn.attr('title','선택됨').parent().addClass('active').siblings().removeClass('active').children('.btn').removeAttr('title');
+            if($tabMenu.is('.effect_fade') === true){
+                $indexContent.addClass('active').siblings().removeClass('on');
+                setTimeout(function(){
+                    $indexContent.addClass('on');
+                },1);
+                setTimeout(function(){
+                    $indexContent.siblings().removeClass('active');
+                },300);
+            }else{
+                $indexContent.addClass('active').siblings().removeClass('active');
+            }
+            if($tabOpen.is('.active')){
+                $tabOpen.removeClass('active').attr('title','탭메뉴 열기').next().stop().slideUp();
+            }
+            $tabOpen.find('span > em').text($thisText);
+            $indexContent.find('.slick-slider').each(function(){$(this).slick('setPosition');});
+        });
+    });
+    // tab menu - E
+})(jQuery);

@@ -7,19 +7,19 @@
 .container .header .logo .link{display:block;width:100%;height:100%;}
 .container .header .logo .link .logo_img{display:block;width:100%;height:100%;background-image:url(../img/common/favicon.png);background-size:contain;}
 .container .header .logo .link .logo_txt{display:block;width:0;height:0;overflow:hidden;text-size:0;}
-.container .header .nav{}
 /* main */
 .container .main{display:block;width:100%;}
 .container .main .visual{display:block;width:100%;height:500px;padding-top:100px;background-image:linear-gradient(20deg,#9cf,#c9f);}
-.container .main .visual:before{display:block;width:100%;height:100%;background-image:url(../img/main/mainVisual.png);background-position:center center;background-size:cover;content:"";}
-.container .main .tab_wrap{display:block;width:100%;position:relative;height:60px;}
-.container .main .tab_wrap .tab_menu{display:block;position:absolute;left:calc(960px - 50vw);top:0;width:100vw;height:100%;background-color:#222;}
-.container .main .tab_wrap .tab_menu .tab_list{display:block;width:100%;height:100%;text-align:center;}
-.container .main .tab_wrap .tab_menu .tab_list .tab_item{display:inline-block;width:300px;height:100%;background-color:rgba(255,255,255,0.5);margin-right:5px;margin-left:5px;border-radius:10px;}
-.container .main .tab_wrap .tab_menu .tab_list .tab_item .btn{display:block;position:relative;overflow:hidden;width:100%;height:100%;border-width:3px;border-color:rgba(255, 255, 255, 0.5);border-radius:10px;vertical-align:center;}
-.container .main .tab_wrap .tab_menu .tab_list .tab_item .btn:before{display:block;position:absolute;right:100%;top:0;width:100%;height:100%;border-radius:5px;background-color:#fff;transition:right 0.3s ease-in-out;}
-.container .main .tab_wrap .tab_menu .tab_list .tab_item .btn:hover:before{right:0%;}
-.container .main .tab_wrap .tab_menu .tab_list .tab_item .btn span{display:inline;position:relative;font:600 24px 'NSK', sans-serif;color:#222;}
-.container .main .tab_wrap .tab_menu .tab_list .tab_item .btn span em{display:inline;}
+.container .main .visual .visual_img{display:block;width:100%;height:100%;}
+.container .main .visual .visual_img:before{display:block;width:100%;height:100%;background-image:url(../img/main/mainVisual.png);background-position:center center;background-size:cover;content:"";}
+.container .main .tab_menu{display:block;width:100%;position:relative;width:100%;height:60px;background-color:#222;}
+.container .main .tab_menu .tab_list{display:block;width:100%;height:100%;text-align:center;}
+.container .main .tab_menu .tab_list .tab_item{display:inline-block;width:250px;height:100%;background-color:rgba(255,255,255,0.5);margin-right:5px;margin-left:5px;border-radius:10px;}
+.container .main .tab_menu .tab_list .tab_item .btn{display:block;position:relative;overflow:hidden;width:100%;height:100%;border:solid 3px rgba(255, 255, 255, 0.5);border-radius:10px;vertical-align:center;}
+.container .main .tab_menu .tab_list .tab_item .btn:before{display:block;position:absolute;right:0;top:0;width:0%;height:100%;border-radius:5px;background-color:#fff;transition:width 0.25s ease-in-out;}
+.container .main .tab_menu .tab_list .tab_item .btn:hover:before{right:unset;left:0;width:100%;}
+.container .main .tab_menu .tab_list .tab_item.active .btn:before{right:unset;left:0;width:100%;}
+.container .main .tab_menu .tab_list .tab_item .btn span{display:inline;position:relative;font:600 24px 'NSK', sans-serif;color:#222;}
+.container .main .tab_menu .tab_list .tab_item .btn span em{display:inline;}
 /* footer */
 .container .footer{}
