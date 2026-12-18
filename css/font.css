@@ -38,3 +38,10 @@
     font-weight:400;
     src:url("../font/NanumPenScript-Regular.woff") format('woff');
 }
+
+/* ONEMobilePOP */
+@font-face{
+    font-family:'OMP';
+    font-weight:400;
+    src:url("../font/ONE_Mobile_POP.woff2") format('woff2');
+}
