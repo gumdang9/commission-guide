@@ -1,5 +1,6 @@
 @charset "UTF-8";
 
+/* common - S */
 /* NotoSansKR */
 @font-face{
     font-family:'NSK';
@@ -31,17 +32,74 @@
     font-weight:200;
     src:url("../font/NotoSansKR-Thin.woff2") format('woff2');
 }
-
-/* NanumPenScript */
+/* Gaegu */
 @font-face{
-    font-family:'NPS';
-    font-weight:400;
-    src:url("../font/NanumPenScript-Regular.woff") format('woff');
+    font-family:'GG';
+    font-weight:200;
+    src:url("../font/Gaegu-Light.woff") format('woff');
 }
+@font-face{
+    font-family:'GG';
+    font-weight:400;
+    src:url("../font/Gaegu-Regular.woff") format('woff');
+}
+@font-face{
+    font-family:'GG';
+    font-weight:600;
+    src:url("../font/Gaegu-Bold.woff") format('woff');
+}
+/* common - E */
 
+/* title font - S */
 /* ONEMobilePOP */
 @font-face{
     font-family:'OMP';
     font-weight:400;
     src:url("../font/ONE_Mobile_POP.woff2") format('woff2');
 }
+/* BlackHanSans */
+@font-face{
+    font-family:'BHS';
+    font-weight:400;
+    src:url("../font/BlackHanSans-Regular.woff") format('woff');
+}
+/* jalnan */
+@font-face{
+    font-family:'JN';
+    font-weight:400;
+    src:url("../font/jalnan.woff2") format('woff2');
+}
+/* KCCMurukmuruk */
+@font-face{
+    font-family:'KMM';
+    font-weight:400;
+    src:url("../font/KCCMurukmuruk.woff") format('woff');
+}
+/* LaundryGothic */
+@font-face{
+    font-family:'LG';
+    font-weight:400;
+    src:url("../font/LaundryGothic-Bold.woff") format('woff');
+}
+/* title font - E */
+
+/* desc font - S */
+/* NanumPenScript */
+@font-face{
+    font-family:'NPS';
+    font-weight:400;
+    src:url("../font/NanumPenScript-Regular.woff") format('woff');
+}
+/* KCC-Hanbit */
+@font-face{
+    font-family:'KHB';
+    font-weight:400;
+    src:url("../font/KCC-Hanbit.woff") format('woff');
+}
+/* Ownglyph_2022_UWY_Si_Woo */
+@font-face{
+    font-family:'OGL';
+    font-weight:400;
+    src:url("../font/Ownglyph_2022_UWY_Si_Woo-Rg.woff2") format('woff2');
+}
+/* desc font - E */
