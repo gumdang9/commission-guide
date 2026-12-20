@@ -12,10 +12,10 @@
 b{font-weight:600;}
 .warning{font-weight:800;color:#e20;}
 .img_box{display:block;overflow:hidden;width:calc(30% + 600px);max-width:100%;margin:0 auto 50px auto;border-radius:30px;box-shadow:5px 10px 15px rgba(0,0,0,0.15);}
-.art_box{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:25px 10px;width:100%;font-size:0;line-height:0;}
+.art_box{display:flex;flex-wrap:wrap;justify-content:space-around;align-items:center;gap:25px 0;width:100%;font-size:0;line-height:0;}
 .art_box .art_item{display:block;width:calc(15% + 150px);}
 .art_box .art_item a{}
-.art_box .art_item a img{border-radius:15px;box-shadow:5px 10px 15px rgba(0,0,0,0.15);transform:scale(0.9);transition:transform 0.3s;}
+.art_box .art_item a img{display:block;max-height:calc(14vw + 150px);border-radius:15px;box-shadow:5px 10px 15px rgba(0,0,0,0.15);transform:scale(0.9);transition:transform 0.3s;}
 .art_box .art_item a img:hover{transform:scale(1.1);}
 /* 주의, 안내 */
 .warning{position:relative;width:fit-content;padding:0 0 0 35px;font:400 18px 'KHB',sans-serif;line-height:30px;color:#48d;letter-spacing:-0.03em;text-align:left;word-break:keep-all;box-sizing:border-box;}
@@ -48,7 +48,7 @@ span.warning{display:inline-block;vertical-align:top;}
 /* tabMenu */
 .main .tab_menu{display:block;position:relative;width:100%;height:80px;background-color:#222;}
 .main .tab_menu .tab_list{display:block;width:100%;height:100%;padding-top:10px;padding-bottom:10px;text-align:center;}
-.main .tab_menu .tab_list .tab_item{display:inline-block;width:250px;height:100%;background-color:rgba(255,255,255,0.5);margin-right:5px;margin-left:5px;border-radius:10px;}
+.main .tab_menu .tab_list .tab_item{display:inline-block;width:calc(5% + 120px);height:100%;background-color:rgba(255,255,255,0.5);margin-right:5px;margin-left:5px;border-radius:10px;}
 .main .tab_menu .tab_list .tab_item .btn{display:block;position:relative;overflow:hidden;width:100%;height:100%;border:solid 3px rgba(255, 255, 255, 0.5);border-radius:10px;text-align:center;vertical-align:middle;}
 .main .tab_menu .tab_list .tab_item .btn:before{display:block;position:absolute;right:0;top:0;width:0%;height:100%;border-radius:5px;background-color:#fff;transition:width 0.25s ease-in-out;}
 .main .tab_menu .tab_list .tab_item .btn:hover:before{right:unset;left:0;width:100%;}
