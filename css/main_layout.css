@@ -1,18 +1,19 @@
 @charset "UTF-8";
 
-/* common */
+/* common - S */
 .container{position:relative;}
 
 /* template */
-.h2{margin-bottom:15px;font:600 30px 'OMP',sans-serif;line-height:1.4;color:rgba(255,255,255,0.9);}
-.h3{margin-bottom:10px;font:400 28px 'OMP',sans-serif;line-height:1.4;color:rgba(255,255,255,0.8);}
-.tit{margin-bottom:10px;font:400 22px 'KHB',sans-serif;line-height:1.4;color:rgba(255,255,255,0.7);}
-.desc{margin-bottom:30px;font:400 20px 'KHB',sans-serif;line-height:1.4;color:rgba(255,255,255,0.6);}
+.h2{margin-bottom:15px;font:600 100% 'OMP',sans-serif;line-height:1.4;color:rgba(255,255,255,0.9);}
+.h3{margin-bottom:10px;font:400 100% 'OMP',sans-serif;line-height:1.4;color:rgba(255,255,255,0.8);}
+.tit{margin-bottom:10px;font:400 100% 'KHB',sans-serif;line-height:1.4;color:rgba(255,255,255,0.7);}
+.desc{margin-bottom:30px;font:400 100% 'KHB',sans-serif;line-height:1.4;color:rgba(255,255,255,0.6);}
 .post{font:400 80% 'KHB',sans-serif;line-height:1.4;color:#459;}
 .post{font:400 80% 'KHB',sans-serif;line-height:1.4;color:rgba(130,160,250,0.7);}
 b{font-weight:600;}
 .warning{font-weight:800;color:#e20;}
-.img_box{display:block;overflow:hidden;width:calc(30% + 600px);max-width:100%;margin:0 auto 50px auto;border-radius:30px;box-shadow:5px 10px 15px rgba(0,0,0,0.15);}
+.img_box{display:block;overflow:hidden;margin:0 auto;border-radius:30px;box-shadow:5px 10px 10px 5px rgba(255,255,255,0.2);}
+.img_box img{width:100%;}
 .art_box{display:flex;flex-wrap:wrap;justify-content:space-around;align-items:center;gap:25px 0;width:100%;font-size:0;line-height:0;}
 .art_box .art_item{display:block;width:calc(15% + 150px);}
 .art_box .art_item a{}
@@ -29,17 +30,18 @@ span.warning{display:inline-block;vertical-align:top;}
 .warning.type2:before{background-position-y:-100%;}
 .warning.type3:before{background-position-y:-200%;}
 .warning.type4:before{background-position-y:-300%;}
+/* common - E */
 
 /* header - S */
 .header{display:block;position:absolute;left:0;top:0;z-index:100;width:100%;height:80px;}
-.header .logo{display:inline-block;position:absolute;left:calc(50% - 40px);top:0;width:70px;height:70px;}
+.header .logo{display:inline-block;position:absolute;left:calc(50% - 40px);top:calc(50% - 40px);width:80px;height:80px;}
 .header .logo .link{display:block;width:100%;height:100%;}
 .header .logo .link .logo_img{display:block;width:100%;height:100%;background-image:url(../img/common/favicon.png);background-size:contain;}
 .header .logo .link .logo_txt{display:block;width:0;height:0;overflow:hidden;font-size:0;}
 /* header - E */
 
 /* main - S */
-.main{display:block;width:100%;}
+.main{display:block;width:100%;font-size:calc(0.5vw + 15px);}
 /* visual */
 .main .visual_wrap{display:block;width:100%;height:700px;padding-top:100px;}
 .main .visual_wrap .visual{display:flex;position:relative;justify-content:center;align-items:center;width:100%;height:100%;text-align:center;}
@@ -62,9 +64,13 @@ span.warning{display:inline-block;vertical-align:top;}
 .main .tab_contents .content_item.active{display:block;height:inherit;}
 /*mainContents*/
 .main .tab_contents .content_item .wrap{}
-.main .tab_contents .content_item .content_wrap{display:block;width:100%;padding:0 30px 50px;text-align:center;}
-.main .tab_contents .content_item .content_wrap .content_box{display:block;width:100%;padding:50px 30px 30px;border-radius:15px;}
+.main .tab_contents .content_item .content_wrap{display:block;width:100%;padding-bottom:50px;text-align:center;}
+.main .tab_contents .content_item .content_wrap .content_box{display:block;width:100%;padding:50px 30px 30px;border-radius:15px;font-size:0;line-height:0;}
 .main .tab_contents .content_item .content_wrap .content_box + .content_box{margin-top:50px;}
+.main .tab_contents .content_item .content_wrap .content_box .content_section{display:inline-block;width:50%;vertical-align:top;}
+.main .tab_contents .content_item .content_wrap .content_box:nth-child(odd) .content_section{text-align:right;}
+.main .tab_contents .content_item .content_wrap .content_box:nth-child(odd) .content_section:nth-child(1){padding-top:50px;}
+.main .tab_contents .content_item .content_wrap .content_box:nth-child(even) .content_section{text-align:left;}
 /* main - E */
 
 /* footer - S */
